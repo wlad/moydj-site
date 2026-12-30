@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>MoyDJ — Offline Podcast Player for DJ Mixes &amp; Music Shows</title>
+  <meta name="description" content="MoyDJ is an offline podcast player with two-zone storage management for long-form DJ mixes and music radio shows from public RSS feeds.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1a1d21;
+      --muted: #57606a;
+      --card: #f6f8fa;
+      --border: #d0d7de;
+      --accent: #0969da;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --fg: #e6edf3;
+        --muted: #8b949e;
+        --card: #161b22;
+        --border: #30363d;
+        --accent: #58a6ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1.25rem 4rem;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 46rem;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+    h2 {
+      margin: 2rem 0 0.6rem;
+      font-size: 1.25rem;
+      line-height: 1.3;
+    }
+    p { margin: 0.75rem 0; }
+    .subtitle {
+      color: var(--muted);
+      margin: 0;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      margin-top: 1rem;
+      font-size: 0.95rem;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover, a:focus-visible {
+      text-decoration: underline;
+    }
+    .box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+      padding: 1rem 1.25rem;
+      margin: 1.25rem 0;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>MoyDJ</h1>
+      <p class="subtitle">Offline podcast player &amp; two-zone storage manager for DJ mixes and music radio shows.</p>
+      <nav aria-label="Page navigation">
+        <a href="/privacy">Privacy Policy / Datenschutzerklärung</a>
+        <a href="#contact">Support &amp; Rights Holders</a>
+        <a href="#de">Deutsch</a>
+      </nav>
+    </header>
+
+    <section id="en" lang="en">
+      <h2>About MoyDJ</h2>
+      <p>
+        MoyDJ is a player for publicly available RSS podcast feeds of long-form DJ mixes and music shows.
+        You choose your genres and a local storage budget, and the client downloads episodes directly from
+        each feed publisher's server for offline playback with automatic rotation and favorites.
+      </p>
+      <p>
+        MoyDJ does <strong>not</strong> host audio files, requires no user account, and includes no ads,
+        analytics, or tracking.
+      </p>
+
+      <div class="box" id="contact">
+        <h2>Support, Feed Publishers &amp; Rights Holders</h2>
+        <p>
+          For technical support, questions about a listed feed, or requests to add, update, or remove a
+          feed from the default catalog (including copyright or data-protection notices), please write to:
+        </p>
+        <p><strong>Email:</strong> <a href="mailto:contact@moydj.app">contact@moydj.app</a></p>
+        <p>
+          When reporting a feed, please include the show title or <code>feed_id</code> (shown in the app's
+          track info panel) so we can process your request promptly. Valid removal requests are applied to
+          the default catalog without delay.
+        </p>
+      </div>
+    </section>
+
+    <section id="de" lang="de">
+      <h2>Über MoyDJ (Deutsch)</h2>
+      <p>
+        MoyDJ ist ein Offline-Podcast-Player mit Zwei-Zonen-Speicherverwaltung für lange DJ-Mixe und
+        Musik-Radioshows aus öffentlich zugänglichen RSS-Feeds. Du wählst Genres und ein lokales
+        Speicherbudget; die App lädt Episoden direkt vom Server des jeweiligen Feed-Anbieters für die
+        Offline-Wiedergabe herunter.
+      </p>
+      <p>
+        MoyDJ hostet <strong>keine</strong> Audiodateien, benötigt kein Nutzerkonto und enthält weder
+        Werbung noch Analyse- oder Tracking-Dienste.
+      </p>
+
+      <div class="box">
+        <h2>Support, Feed-Anbieter &amp; Rechteinhaber</h2>
+        <p>
+          Bei Support-Fragen, Hinweisen zu einem gelisteten Feed oder Anfragen zur Aufnahme, Aktualisierung
+          oder Entfernung eines Feeds aus dem Standardkatalog (einschließlich Urheberrechts- oder
+          Datenschutzanfragen) wende dich bitte an:
+        </p>
+        <p><strong>E-Mail:</strong> <a href="mailto:contact@moydj.app">contact@moydj.app</a></p>
+        <p>
+          Bitte gib bei Meldungen nach Möglichkeit den Show-Namen oder die <code>feed_id</code> (aus der
+          Track-Info-Ansicht der App) an, damit wir dein Anliegen schnell bearbeiten können.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        <a href="/privacy">Privacy Policy / Datenschutzerklärung</a> ·
+        Contact: <a href="mailto:contact@moydj.app">contact@moydj.app</a>
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
